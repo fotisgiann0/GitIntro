@@ -1,1 +1,1 @@
-print("Hello, you Git!")
+print("Hello from git")
